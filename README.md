@@ -5,7 +5,7 @@ The topic of the course was environmental sustainability, so the game focuses on
 
 To keep it lightweight and clear, this repository contains only the C# scripts in the project that were written by us, as well as a playable build.
 
-# Overview
+# Story
 This is a 2D top-down story game centered around the extinction of the Christmas Island Shrew. The player is sent back in time to the early 20th century to learn and uncover the causes that contributed to the species' extinction, and to hopefully save them in the end. 
 
 # Playable Build
