@@ -38,11 +38,11 @@ Generative and Agentic AI were used during the development of this project to he
 
 My personal use of AI on this project has been strictly limited to chat-based AI for script-specific syntax consultation, boilerplate implementation, and error handling.
 
-## Credits
-# Music
+# Credits
+## Music
 Most music tracks have been stripped from the final build due to copyright/IP
 
-# Sprites
+## Sprites
 Unity Asset Store
 - Pixel Art Top Down - Cainos
 - Pixel Art Forest - edermunizz
