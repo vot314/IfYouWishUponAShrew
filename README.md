@@ -8,6 +8,11 @@ To keep it lightweight and clear, this repository contains only the C# scripts i
 # Overview
 This is a 2D top-down story game centered around the extinction of the Christmas Island Shrew. The player is sent back in time to the early 20th century to learn and uncover the causes that contributed to the species' extinction, and to hopefully save them in the end. 
 
+# Playable Build
+Under releases, download and extract If_You_Wish_Upon_A_Shrew.zip, open the extracted folder, and run If_You_Wish_Upon_A_Shrew.exe
+
+Note: the game currently only supports Windows 10/Windows 11
+
 # Contributors
 This project was made with the help of three other contributors, their roles and contributions are listed below:
 
