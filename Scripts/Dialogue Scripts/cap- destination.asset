@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 969028f9c19ad274ab581aeeea798fd2, type: 3}
+  m_Name: cap- destination
+  m_EditorClassIdentifier: 
+  disableMovementWhileActive: 1
+  canTalkAgain: 1
+  lines:
+  - speaker: Ship Captain
+    text: Destination's Christmas Island, my friend.
+    choices: []
+  - speaker: Traveller
+    text: Is it always Christmas there?
+    choices: []
+  - speaker: Ship Captain
+    text: Nah. It was just discovered on Christmas Day.
+    choices: []
+  - speaker: Ship Captain
+    text: Boy, I'm glad the guy who found the island didn't deliver me from the womb,
+      or I'd be named National Independence Day
+    choices: []
+  - speaker: Ship Captain
+    text: Anyway
+    choices: []
+  - speaker: Ship Captain
+    text: We'll be the first few to see that for ourselves!
+    choices: []
+  - speaker: Ship Captain
+    text: I heard it's a pretty hot vacation spot
+    choices:
+    - label: Got any questions for me?
+      nextDialogue: {fileID: 11400000, guid: e4d9abf3516384b45be22d0964ab531f, type: 2}
+    - label: I'm good
+      nextDialogue: {fileID: 11400000, guid: 9a75868345ec170459a6074149191dbe, type: 2}

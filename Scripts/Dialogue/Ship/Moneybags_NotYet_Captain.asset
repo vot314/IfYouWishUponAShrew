@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 969028f9c19ad274ab581aeeea798fd2, type: 3}
+  m_Name: Moneybags_NotYet_Captain
+  m_EditorClassIdentifier: 
+  disableMovementWhileActive: 1
+  canTalkAgain: 1
+  lines:
+  - speaker: Mr. Moneybags
+    text: You again? I'm reviewing my investments. They don't review themselves,
+      you know.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Mr. Moneybags
+    text: Go talk to the others first. You still haven't spoken to the <color=#8fd3ff>captain</color>.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Mr. Moneybags
+    text: Come back after that, and I might spare you a moment.
+    choices: []
+    autoAdvanceDelay: 0

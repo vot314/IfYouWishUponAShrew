@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 969028f9c19ad274ab581aeeea798fd2, type: 3}
+  m_Name: WishingWell
+  m_EditorClassIdentifier: 
+  disableMovementWhileActive: 1
+  canTalkAgain: 1
+  lines:
+  - speaker: 
+    text: It's an old, worn-down wishing well...
+    choices: []
+  - speaker: 
+    text: You reach into your pocket and pull out a lone penny. Weren't they discontinued?
+    choices:
+    - label: Make a wish
+      nextDialogue: {fileID: 11400000, guid: 06c814ed60e7e254cb79a2ddd0ac7c24, type: 2}
+    - label: Nah, I'm good
+      nextDialogue: {fileID: 11400000, guid: d19e3c6c29c2392459f74d724480535e, type: 2}

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 969028f9c19ad274ab581aeeea798fd2, type: 3}
+  m_Name: cap - ship
+  m_EditorClassIdentifier: 
+  disableMovementWhileActive: 1
+  canTalkAgain: 1
+  lines:
+  - speaker: Ship Captain
+    text: The SS Hindustan's a commerical steamer. Our passengers include cargo and
+      people!
+    choices: []
+  - speaker: Traveller
+    text: Do you guys allow animals?
+    choices: []
+  - speaker: Ship Captain
+    text: Pets, yes.
+    choices: []
+  - speaker: Ship Captain
+    text: Pests, well. No one really allows a pest onboard. They just appear.
+    choices: []
+  - speaker: Traveller
+    text: What do you do about pests if you find any?
+    choices: []
+  - speaker: Ship Captain
+    text: Uh... I think one of the passengers has a cat. Maybe I'll just borrow it.
+    choices:
+    - label: Got any questions for me?
+      nextDialogue: {fileID: 11400000, guid: e4d9abf3516384b45be22d0964ab531f, type: 2}
+    - label: I'm good
+      nextDialogue: {fileID: 11400000, guid: 9a75868345ec170459a6074149191dbe, type: 2}

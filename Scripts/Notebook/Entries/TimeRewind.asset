@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fdb3418c4c66d94b995cad827acf9f4, type: 3}
+  m_Name: TimeRewind
+  m_EditorClassIdentifier: 
+  chapter: 0
+  id: 2
+  title: 
+  description: The Wizard Shrew sent you back to 1899 with the last of his magic.
+    <color=#3e7e96>If things go wrong, talk to him and he can rewind time.</color>
+    His power is limited, so use your time wisely!

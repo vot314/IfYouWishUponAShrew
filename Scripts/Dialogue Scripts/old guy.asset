@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 969028f9c19ad274ab581aeeea798fd2, type: 3}
+  m_Name: old guy
+  m_EditorClassIdentifier: 
+  disableMovementWhileActive: 1
+  canTalkAgain: 0
+  lines:
+  - speaker: Old Person
+    text: Eh?
+    choices: []
+  - speaker: Old Person
+    text: Kid, is the sun going up or down?
+    choices: []
+  - speaker: Traveller
+    text: Down, sir. It's sunset.
+    choices: []
+  - speaker: Old Person
+    text: Aw, shucks! I missed the boarding time.
+    choices: []
+  - speaker: Old Person
+    text: The dang baker was outta them hardtack! I had to wait another twenty minutes!
+    choices: []
+  - speaker: Old Person
+    text: Ah, whatever. Guess this ticket isn't much use to me anymore. Here's a
+      tip, kid.
+    choices: []
+  - speaker: 
+    text: You picked up a Boarding Ticket!
+    choices: []

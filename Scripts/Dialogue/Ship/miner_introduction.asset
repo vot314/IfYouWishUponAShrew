@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 969028f9c19ad274ab581aeeea798fd2, type: 3}
+  m_Name: miner_introduction
+  m_EditorClassIdentifier: 
+  disableMovementWhileActive: 1
+  canTalkAgain: 1
+  lines:
+  - speaker: Miner
+    text: Yo
+    choices: []
+  - speaker: Miner
+    text: You going to the island to work?
+    choices: []
+  - speaker: Player
+    text: "No, uh\u2026 just sightseeing."
+    choices: []
+  - speaker: Miner
+    text: "I\u2019m going to work in the new mines they\u2019re opening up."
+    choices: []
+  - speaker: Player
+    text: mines?
+    choices: []
+  - speaker: Miner
+    text: Island has a ton of this fertilizer rock. I mine it out, I get money.
+    choices: []
+  - speaker: Player
+    text: Doesn't that hurt the environment?
+    choices: []
+  - speaker: Miner
+    text: "My friend, either I blast holes in the ground or they\u2019ll blast holes in my wallet."
+    choices: []
+  - speaker: Player
+    text: "Could the shrews\u2019 habitats have been damaged by the mining\u2026?"
+    choices: []

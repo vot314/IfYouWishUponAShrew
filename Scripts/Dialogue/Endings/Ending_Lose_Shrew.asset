@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 969028f9c19ad274ab581aeeea798fd2, type: 3}
+  m_Name: Ending_Lose_Shrew
+  m_EditorClassIdentifier: 
+  disableMovementWhileActive: 1
+  canTalkAgain: 0
+  lines:
+  - speaker: Wizard Shrew
+    text: Traveller... you didn't do it.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: The rats reached the island... my species is gone.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: ...but I still have a little magic left.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: I could <color=#40cacf>rewind time</color> to the moment you made your
+      choice. Shall we try again?
+    choices:
+    - label: Rewind time
+      nextDialogue: {fileID: 11400000, guid: a305fb90c8ad44d4e81987bb540c4d38, type: 2}
+    - label: Not yet
+      nextDialogue: {fileID: 11400000, guid: f426afc419f9c4b8bb0cc85daa659dd3, type: 2}
+    autoAdvanceDelay: 0

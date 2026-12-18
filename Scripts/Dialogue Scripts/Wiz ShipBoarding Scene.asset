@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 969028f9c19ad274ab581aeeea798fd2, type: 3}
+  m_Name: Wiz ShipBoarding Scene
+  m_EditorClassIdentifier: 
+  disableMovementWhileActive: 1
+  canTalkAgain: 0
+  lines:
+  - speaker: Wizard Shrew
+    text: 'There it is! The boat that started all of this:'
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: The SS Hindustan.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: We gotta get on that ship!
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Player
+    text: Okay, use a spell to magic me onboard!
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: Don't be lazy.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: Look around to see if you can find something useful. Talk to me again in
+      <color=#34d8eb>about 60 seconds</color> if you can't find anything.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: I can <color=#34d8eb>time travel</color> us back so you can <color=#32d1ed>try
+      again.</color>
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: 'But remember: my power is <b>limited</b>. The clock starts now, so be
+      <color=#ffd75e>time-efficient</color>!'
+    choices: []
+    autoAdvanceDelay: 0

@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 969028f9c19ad274ab581aeeea798fd2, type: 3}
+  m_Name: TestHexagonDialogue
+  m_EditorClassIdentifier: 
+  disableMovementWhileActive: 1
+  canTalkAgain: 0
+  lines:
+  - speaker: bowl of fruit
+    text: What's that?
+    choices: []
+  - speaker: bowl of fruit
+    text: I'm a <palette>BOWL of FRUIT!</palette>
+    choices: []
+  - speaker: bowl of fruit
+    text: That's who I'd like to be, anyway.
+    choices: []
+  - speaker: bowl of fruit
+    text: Unfortunately, the devs are too lazy to implement me, so I'm a hexagon
+      for now.
+    choices: []
+  - speaker: bowl of fruit
+    text: Not that I'm complaining - hexagons are the bestagons!
+    choices: []
+  - speaker: bowl of fruit
+    text: Anyway, what shape do you want to be?
+    choices:
+    - label: Square
+      nextDialogue: {fileID: 11400000, guid: d33f07c666b691f45bf47b8fa133e806, type: 2}
+    - label: Circle
+      nextDialogue: {fileID: 11400000, guid: 9a304ef148efffc418931bf9d3f30931, type: 2}
+    - label: Hexagon
+      nextDialogue: {fileID: 11400000, guid: b9d47217dcbb08845bf7c372be8c2c27, type: 2}

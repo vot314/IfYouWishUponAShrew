@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 969028f9c19ad274ab581aeeea798fd2, type: 3}
+  m_Name: Captain_OnBoard
+  m_EditorClassIdentifier: 
+  disableMovementWhileActive: 1
+  canTalkAgain: 1
+  lines:
+  - speaker: Traveller
+    text: Captain! How's the voyage going?
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Ship Captain
+    text: Smooth sailing, my friend. Christmas Island's only a few days off now.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Ship Captain
+    text: Strange thing, though. The crew keeps hearing scratching down in the cargo
+      hold.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Traveller
+    text: Scratching?
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Ship Captain
+    text: Probably just the old girl settling. She creaks worse than my knees.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Ship Captain
+    text: If you're after company, Mr. Moneybags hasn't stopped talking about that
+      island since we left port.
+    choices: []
+    autoAdvanceDelay: 0

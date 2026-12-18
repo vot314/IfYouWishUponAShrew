@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 969028f9c19ad274ab581aeeea798fd2, type: 3}
+  m_Name: WizardShrew
+  m_EditorClassIdentifier: 
+  disableMovementWhileActive: 1
+  canTalkAgain: 0
+  lines:
+  - speaker: ???
+    text: Is this... <color=#40cacf>the future?</color>
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: ???
+    text: Player... You must help me!
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: ???
+    text: I am the <color=#d620b2>Wizard Shrew</color>, and my species is in <b>danger</b>!
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: My home is <color=#40cacf>Christmas Island</color>, a tiny island far out
+      in the Indian Ocean.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: In <b>1899</b>, a ship called the <i>SS Hindustan</i> brought black rats
+      to my island... and my kind never recovered.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: But my magic can bend <color=#40cacf>time</color>. I'm taking you <b>over
+      a hundred years into the past</b>, to <color=#40cacf>London, 1899</color>,
+      the day that ship sets sail.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: If things go wrong, I can <color=#40cacf>rewind time</color> and let you
+      try again.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: But I have <b>limited power</b>, so you'll have to be <color=#ffd75e>time-efficient</color>.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Player
+    text: Back to 1899?! Okay... I'm ready.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: Hang tight!
+    choices: []
+    autoAdvanceDelay: 0

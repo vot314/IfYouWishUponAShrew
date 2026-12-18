@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 969028f9c19ad274ab581aeeea798fd2, type: 3}
+  m_Name: wizard - time ended
+  m_EditorClassIdentifier: 
+  disableMovementWhileActive: 1
+  canTalkAgain: 1
+  lines:
+  - speaker: Wizard Shrew
+    text: Ship's departing now.
+    choices: []
+    autoAdvanceDelay: 0
+    voiceBlip: {fileID: 0}
+  - speaker: Wizard Shrew
+    text: Looks like we didn't make it in time...
+    choices: []
+    autoAdvanceDelay: 0
+    voiceBlip: {fileID: 0}
+  - speaker: Wizard Shrew
+    text: Come talk to me again if you would like to try again.
+    choices: []
+    autoAdvanceDelay: 0
+    voiceBlip: {fileID: 0}
+  - speaker: Wizard Shrew
+    text: But before we rewind, see that old man who just showed up? Go talk to him
+      first. He might have something useful.
+    choices: []
+    autoAdvanceDelay: 0
+    voiceBlip: {fileID: 0}

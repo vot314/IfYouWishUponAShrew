@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 969028f9c19ad274ab581aeeea798fd2, type: 3}
+  m_Name: got any questions 4 me
+  m_EditorClassIdentifier: 
+  disableMovementWhileActive: 1
+  canTalkAgain: 1
+  lines:
+  - speaker: Ship Captain
+    text: Got any questions for me?
+    choices:
+    - label: About the ship's destination...
+      nextDialogue: {fileID: 11400000, guid: 4a5b0855041a1e64c9121162ad814790, type: 2}
+    - label: About the ship...
+      nextDialogue: {fileID: 11400000, guid: e0648a64570b890458690f5ebf0c9e40, type: 2}
+    - label: About the ship's purpose...
+      nextDialogue: {fileID: 11400000, guid: 1f7cacd0187c5cc49b5a409bf5732ded, type: 2}

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 969028f9c19ad274ab581aeeea798fd2, type: 3}
+  m_Name: Moneybags_NotYet_Both
+  m_EditorClassIdentifier: 
+  disableMovementWhileActive: 1
+  canTalkAgain: 1
+  lines:
+  - speaker: Mr. Moneybags
+    text: Hm? Not now, not now! I'm in the middle of very important, very <color=#ffd75e>rich</color>
+      business.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Mr. Moneybags
+    text: Do you know how many coins a man has to count before supper? All of them.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Mr. Moneybags
+    text: Go talk to the others first. You haven't even met the <color=#8fd3ff>captain</color>
+      or that dusty <color=#ffb070>miner</color> yet.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Mr. Moneybags
+    text: Come back once you've spoken to both of them. Then perhaps I'll squeeze
+      you in.
+    choices: []
+    autoAdvanceDelay: 0

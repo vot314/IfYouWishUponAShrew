@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 969028f9c19ad274ab581aeeea798fd2, type: 3}
+  m_Name: cap - purpose
+  m_EditorClassIdentifier: 
+  disableMovementWhileActive: 1
+  canTalkAgain: 1
+  lines:
+  - speaker: Traveller
+    text: Why're we headed to Christmas Island, anyway?
+    choices: []
+  - speaker: Ship Captain
+    text: Sailing for sailing's sake, my friend
+    choices: []
+  - speaker: Traveller
+    text: Bazinga! Not with these oil prices!
+    choices: []
+  - speaker: Ship Captain
+    text: I have no idea what you're talking about...
+    choices: []
+  - speaker: Ship Captain
+    text: Oil is cheaper than air, and air's free.
+    choices: []
+  - speaker: Wizard Shrew
+    text: Traveller, they don't have oil inflation at this time. It only costs a
+      dollar a gallon.
+    choices: []
+  - speaker: Traveller
+    text: Oops
+    choices: []
+  - speaker: Ship Captain
+    text: But if I had to say... I think they discovered some phosphate mines over
+      there. The passengers might know more about that.
+    choices: []
+  - speaker: Traveller
+    text: Phosphate?
+    choices: []
+  - speaker: Ship Captain
+    text: Yeah, that's what they make fertilizer out of.
+    choices: []
+  - speaker: Ship Captain
+    text: I'm not much of a land guy. I think poop would work just as well.
+    choices: []
+  - speaker: Ship Captain
+    text: But who am I to complain? If you guys want the island bounty, I got a job
+      sailing you there. Ha ha.
+    choices:
+    - label: Got any questions for me?
+      nextDialogue: {fileID: 11400000, guid: e4d9abf3516384b45be22d0964ab531f, type: 2}
+    - label: I'm good
+      nextDialogue: {fileID: 11400000, guid: 9a75868345ec170459a6074149191dbe, type: 2}

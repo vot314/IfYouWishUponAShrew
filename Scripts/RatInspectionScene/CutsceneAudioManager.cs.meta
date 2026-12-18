@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 0f1211557ee6ca94ab69b058ece4ae46
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - videoPlayer: {instanceID: 0}
+  - audioSource: {instanceID: 0}
+  - footstep_1: {fileID: 8300000, guid: 2ee95650c92a22d449d7b47af30922b8, type: 3}
+  - footstep_2: {instanceID: 0}
+  - footstep_3: {instanceID: 0}
+  - gasp: {instanceID: 0}
+  - rat: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

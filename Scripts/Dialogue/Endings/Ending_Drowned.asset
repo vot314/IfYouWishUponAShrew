@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 969028f9c19ad274ab581aeeea798fd2, type: 3}
+  m_Name: Ending_Drowned
+  m_EditorClassIdentifier: 
+  disableMovementWhileActive: 1
+  canTalkAgain: 0
+  lines:
+  - speaker: 
+    text: ...You wake up coughing on a quiet, unfamiliar beach.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Traveller
+    text: Where... am I? This isn't Christmas Island.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Traveller
+    text: The ship is long gone. I have no idea what happened to the island...
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Traveller
+    text: Did the shrews make it? Or did the rats take over? I'll never know.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: Traveller! There you are! You nearly drowned!
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: Stopping the ship didn't fix anything. There will always be <b>another
+      ship</b>...
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: The rats would have simply arrived on a different one. We never dealt with
+      the <color=#d1477c>rats</color> themselves.
+    choices: []
+    autoAdvanceDelay: 0
+  - speaker: Wizard Shrew
+    text: My magic can still <color=#40cacf>rewind time</color> to the moment you
+      made your choice. Shall we try again?
+    choices:
+    - label: Rewind time
+      nextDialogue: {fileID: 11400000, guid: a305fb90c8ad44d4e81987bb540c4d38, type: 2}
+    - label: Not yet
+      nextDialogue: {fileID: 11400000, guid: f426afc419f9c4b8bb0cc85daa659dd3, type: 2}
+    autoAdvanceDelay: 0

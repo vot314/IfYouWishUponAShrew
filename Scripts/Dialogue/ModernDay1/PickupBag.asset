@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 969028f9c19ad274ab581aeeea798fd2, type: 3}
+  m_Name: PickupBag
+  m_EditorClassIdentifier: 
+  disableMovementWhileActive: 1
+  canTalkAgain: 0
+  lines:
+  - speaker: 
+    text: You picked up a <b>Notebook</b> and a <b>Pouch</b>!
+    choices: []
+  - speaker: 
+    text: The <b>Notebook</b> will <color=#40cacf>record any useful hints and clues</color>
+      you may find going forward.
+    choices: []
+  - speaker: 
+    text: The <b>Pouch</b> will allow you to <color=#40cacf>pick up items</color>
+      along your journey. <color=#40cacf>Contents will be displayed in the notebook.</color>
+    choices: []
+  - speaker: 
+    text: Press <b>[TAB]</b> to open the notebook.
+    choices: []

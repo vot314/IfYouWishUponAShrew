@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 969028f9c19ad274ab581aeeea798fd2, type: 3}
+  m_Name: wizard_intro_1
+  m_EditorClassIdentifier: 
+  disableMovementWhileActive: 0
+  canTalkAgain: 1
+  lines:
+  - speaker: Wizard Shrew
+    text: ...
+    choices: []
+  - speaker: Wizard Shrew
+    text: Is this... the future?
+    choices: []
+  - speaker: Wizard Shrew
+    text: Player, you must help me.
+    choices: []
+  - speaker: Wizard Shrew
+    text: I am the Wizard Shrew, possibly the last surviving member my species, the
+      Christmas Island Shrew.
+    choices: []
+  - speaker: Wizard Shrew
+    text: Our habitat is in catastrophe, our habitat and ecosystem ruined by pollution
+      and disease.
+    choices: []
+  - speaker: Wizard Shrew
+    text: I used what little of my power left to time travel here, to your present,
+      in the hopes of finding a savior.
+    choices: []
+  - speaker: Wizard Shrew
+    text: There's no time to explain. We must depart.
+    choices: []
